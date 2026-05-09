@@ -552,7 +552,11 @@ nav.scrolled .nav-logo img {
   .footer-contact-item { display: flex; align-items: flex-start; gap: 12px; color: rgba(255,255,255,.55); font-size: .86rem; font-weight: 500; line-height: 1.6; }
   .footer-contact-item svg { width: 18px; height: 18px; color: var(--gold); flex-shrink: 0; margin-top: 2px; }
   .footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px; padding-top: 34px; }
-  .footer-copy { font-size: .74rem; font-weight: 500; color: rgba(255,255,255,.35); letter-spacing: .05em; }
+  .footer-copy { font-size: .74rem; font-weight: 500; color: rgba(255,255,255,.35); letter-spacing: .05em; flex: 1; }
+  .footer-credit { font-size: .74rem; font-weight: 500; color: rgba(255,255,255,.35); letter-spacing: .05em; text-align: center; flex: 1; }
+  .footer-credit a { color: var(--gold); text-decoration: none; font-weight: 700; }
+  .footer-credit a:hover { opacity: .8; }
+  .footer-brochure { flex: 1; justify-content: flex-end; display: inline-flex; }
   .footer-social { display: flex; gap: 10px; }
   .social-btn {
     width: 40px; height: 40px; border: 1.5px solid rgba(201,168,76,.22);
@@ -631,6 +635,7 @@ nav.scrolled .nav-logo img {
     footer { padding: 60px 24px 32px; }
     .footer-top { grid-template-columns: 1fr; gap: 40px; }
     .footer-bottom { flex-direction: column; text-align: center; }
+    .footer-brochure { justify-content: center; }
     .footer-social { justify-content: center; }
     .footer-desc { max-width: 100%; }
   }
@@ -1072,7 +1077,8 @@ nav.scrolled .nav-logo img {
   </div>
   <div class="footer-bottom">
     <p class="footer-copy">© 2026 Ara Escobedo · Asesoría Financiera · Todos los derechos reservados.</p>
-    <a href="Imagenes/BROCHURE_ARA.pdf" download style="display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:opacity .3s;" onmouseenter="this.style.opacity='.7'" onmouseleave="this.style.opacity='1'">
+    <p class="footer-credit">Realizado por <a href="https://partumdesign.com.mx" target="_blank" rel="noopener noreferrer">Partum design</a></p>
+    <a href="Imagenes/BROCHURE_ARA.pdf" download class="footer-brochure" style="display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:opacity .3s;" onmouseenter="this.style.opacity='.7'" onmouseleave="this.style.opacity='1'">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
       Brochure PDF
     </a>
